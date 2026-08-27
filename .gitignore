@@ -1,0 +1,7 @@
+# Compiled Java class output
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
